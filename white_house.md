@@ -1,4 +1,5 @@
 # **THE NEW WHITE HOUSE**
+## By Anthony Matarazzo (c) 2026
 
 ## **A Vision for an Expanded Presidential, Diplomatic, International Conference and Hospitality Complex**
 
