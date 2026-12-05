@@ -1,331 +1,387 @@
-# **THE UNITED NATIONS OF THE CROOKED NECK**
+# **The United Nations of Food, Family & the Crooked Neck**
 
-### **An international medical, chemical and biblical comedy roast**
+*A global comedy roast about food, culture, medical research, and the universal human condition.*
 
-*An absurdist stand-up performance featuring a cartoonishly malfunctioning comedian, inspired by the exaggerated vocal comedy of Police Academy.*
+**Characters**
 
-**Performance direction:** The comedian speaks with a deliberately uncontrolled, bouncing tongue, exaggerated consonants, stutters, squeaks, nasal sounds, sudden pitch changes and garbled syllables. The physical disabilities and simulated medical emergencies are separate slapstick effects, not punchlines about disabled people.
+- **LESTER CRANKSHAFT** – The comedian, whose neck seems to have its own foreign policy.
+- **AMERICA** – Loves big portions, barbecue, and arguing about everything.
+- **CHINA** – Proud of its food traditions, manufacturing, and efficiency.
+- **INDIA** – Brings spices, hospitality, and enough food to feed the entire audience.
+- **GERMANY** – Precision engineering, sausages, and very serious paperwork.
+- **SWITZERLAND** – Chocolate, cheese, watches, and expensive healthcare.
+- **FRANCE** – Bread, wine, sauces, and a deeply personal relationship with culinary criticism.
+- **UN MODERATOR** – Trying to keep everyone civil.
 
-# THE UNITED NATIONS OF THE CROOKED NECK
-
-### A Global Medical Research & Chemical Safety Roast
-
-**CHARACTERS**
-
-- LESTER CRANKSHAFT — The comedian, wearing a crooked medical coat, oversized glasses and a neck brace.
-- AMERICA — A diplomatic representative.
-- CHINA — A chemical manufacturing representative.
-- INDIA — A pharmaceutical manufacturing representative.
-- GERMANY — An industrial safety representative.
-- SWITZERLAND — A pharmaceutical research representative.
-- FRANCE — A restaurant and chemical safety representative.
-- THE UNITED NATIONS — An increasingly confused moderator.
-
-*[Lights up. Lester is lying on the stage behind a podium. A plastic skeleton stands beside him. He drags himself toward the microphone, making exaggerated rubbery squeaking noises.]*
+## **Scene 1: The international dinner table**
 
 **LESTER:**\
-"G-g-g-greeeeetings, my int-t-t-tternational fr-friends! Bwehehehe! I am Doctor L-L-Lester Crankshaft! Specialist in c-c-cervical diplomacy!"
-
-*[He tries to stand. His knees wobble. He falls gently onto a padded mat.]*
-
-"Ahh! The United Nations has finally recognized my position! I'M DOWN WITH INTERNATIONAL COOPERATION!"
-
-### SCENE 1 — THE NECK: THE ORIGINAL INTERNATIONAL HIGHWAY
-
-**LESTER:**\
-"Before we discuss nations, we must discuss the n-n-n-neck! Seven cervical vertebrae! C-one through C-seven! Bwaaa-ha-ha!"
-
-*[He holds up seven plastic vertebrae.]*
-
-"America! China! India! Germany! France! Switzerland! Everybody's connected!"
+Ladies and gentlemen! Welcome to the United Nations International Dinner! Tonight, every country brings its best food, its finest science, and one person who refuses to read the safety instructions!
 
 **AMERICA:**\
-"What does the neck have to do with international relations?"
+We brought barbecue ribs, fried chicken, macaroni and cheese, and a bucket of biscuits!
 
 **LESTER:**\
-"Everything! It connects the head to the body! Without it, your head is just another independent territory!"
-
-*[He turns his head dramatically.]*
-
-"America has been looking over its shoulder! China has been looking ahead! Europe has been looking sideways! And the neck is filing a complaint with the orthopedic department!"
-
-**CHINA:**\
-"Our industrial production is enormous."
-
-**LESTER:**\
-"Y-y-yes! But can you manufacture a replacement cervical spine? Bwehehe! Seven vertebrae, one spinal cord, two carotid arteries, jugular veins! That's a whole international supply chain!"
-
-### SCENE 2 — AMERICA AND THE INTERNATIONAL HEALTH ORGANIZATIONS
+America, that's not a dinner. That's a construction project!
 
 **AMERICA:**\
-"We have our own medical institutions, research universities and pharmaceutical companies."
+We believe in freedom!
 
 **LESTER:**\
-"Y-y-yes, America! And you have the WHO!"
-
-*[He looks around.]*
-
-"Well... had... participated... withdrew\... reconsidered... diplomatic paperwork... BWAHAHA!"
+You believe in freedom from buttons on your trousers!
 
 **AMERICA:**\
-"International health cooperation is complicated."
+We also brought a salad.
 
 **LESTER:**\
-"Complicated? My neck has more international cooperation than your foreign policy!"
-
-*[He points at the skeleton.]*
-
-"Look at the atlas! Look at the axis! They're both international navigation systems!"
-
-"Genesis says mankind was created in God's image. But somewhere between the Garden of Eden and the pharmaceutical procurement office, somebody misplaced the informed-consent paperwork!"
+Where is it?
 
 **AMERICA:**\
-"You're referring to historical medical abuses?"
-
-**LESTER:**\
-"Y-y-yes! Guatemala! MKUltra! The vaccination deception in Pakistan! Trovan in Nigeria!"
-
-*[He produces an enormous folder.]*
-
-"Four historical reminders that medical science must never become an excuse to abandon human dignity!"
-
-**THE UNITED NATIONS:**\
-"Doctor, please remain respectful."
-
-**LESTER:**\
-"Respectful? I'm wearing a neck brace and reading the historical record! What more do you want? A notarized apology from Adam and Eve?"
-
-### SCENE 3 — CHINA AND THE CHEMICAL INDUSTRY
-
-**CHINA:**\
-"China has become a major global chemical manufacturing power."
-
-**LESTER:**\
-"Y-y-yes! Chemical production! Polymers! Industrial intermediates! Pharmaceuticals! Advanced materials!"
-
-*[He pulls out a miniature factory.]*
-
-"China has the chemical factory. America has the research university. Germany has the engineering department. India has the pharmaceutical production line!"
-
-*[He looks at the audience.]*
-
-"And I have a neck that needs a structural engineer!"
-
-**CHINA:**\
-"We manufacture materials for the world."
-
-**LESTER:**\
-"Wonderful! But who's reading the Safety Data Sheet?"
-
-*[He opens a huge binder.]*
-
-"Section one: Identification. Section two: Hazards. Section three: Composition. Section four: First aid!"
-
-*[He gasps dramatically.]*
-
-"Section five: Firefighting measures! Section six: Accidental release measures!"
-
-*[He whispers.]*
-
-"Section seven: Handling and storage."
-
-*[He looks directly at China.]*
-
-"That's not a biblical chapter, folks! That's the book of Chemical Revelation!"
-
-### SCENE 4 — INDIA AND THE PHARMACEUTICAL PIPELINE
+It's underneath the cheese.
 
 **INDIA:**\
-"India supplies enormous quantities of generic medicines and pharmaceutical products."
+We brought biryani, samosas, naan, dal, and curry.
 
 **LESTER:**\
-"Y-y-y-YES! The pharmacy of the world!"
-
-*[He produces an enormous cardboard prescription.]*
-
-"India manufactures. Europe researches. China supplies important ingredients. America develops treatments. Everybody participates!"
+That's wonderful! How spicy is it?
 
 **INDIA:**\
-"International quality standards matter."
+We have five levels.
 
 **LESTER:**\
-"Exactly! Good Manufacturing Practice! Quality control! Clinical trial oversight! Informed consent!"
-
-*[He tries to pronounce the words rapidly.]*
-
-"G-G-Good manufacturrrring prrrractice! C-clinical! C-c-c-consent!"
-
-*[His tongue flutters theatrically.]*
-
-"Somebody get this man a pronunciation certificate!"
+Excellent. I'll take level one.
 
 **INDIA:**\
-"Medical research must protect the patient."
+Level one is for babies.
 
 **LESTER:**\
-"AMEN! Thou shalt not experiment on thy neighbor without informed consent!"
+Then I'll take the baby portion!
 
-*[He raises the Bible.]*
+**CHINA:**\
+We brought dumplings, noodles, roast duck, and hot pot.
 
-"That's the eleventh commandment, apparently! Written after somebody found the original research protocols!"
+**LESTER:**\
+Hot pot? I thought we were having dinner, not conducting industrial testing!
 
-### SCENE 5 — GERMANY, ENGINEERING AND THE SAFETY MANUAL
+**CHINA:**\
+The soup is very hot.
+
+**LESTER:**\
+I can tell! My tongue just applied for diplomatic asylum!
 
 **GERMANY:**\
-"We take industrial engineering and safety seriously."
+We brought bratwurst, pretzels, sauerkraut, and potatoes.
 
 **LESTER:**\
-"Ja! Engineering! Precision! Manufacturing!"
-
-*[He holds up a plastic neck model.]*
-
-"Seven vertebrae! German engineering! Except mine came from the bargain bin!"
+Germany, your food is delicious. But why does every sausage look like it has been manufactured under ISO certification?
 
 **GERMANY:**\
-"You should follow the safety instructions."
+Because quality is important.
 
 **LESTER:**\
-"Of course! A German safety manual is so thorough it has a safety manual explaining how to read the safety manual!"
+I asked for lunch, not a factory acceptance test!
 
-*[He turns a page.]*
+**FRANCE:**\
+We brought baguettes, croissants, cheese, and a beautiful sauce.
 
-"Warning: Do not operate the comedian without adequate cervical support!"
+**LESTER:**\
+France, that bread is wonderful. How long did it take to make?
 
-*[He stands, shakes violently like a malfunctioning machine, and drops back onto the mat.]*
+**FRANCE:**\
+Three hours.
 
-"ACH! THE WARRANTY HAS EXPIRED!"
+**LESTER:**\
+I bought a loaf in America that lasted three months. It was still soft enough to use as a pillow!
 
-### SCENE 6 — SWITZERLAND AND THE PHARMACEUTICAL INDUSTRY
+**FRANCE:**\
+That is not bread. That is a building material.
 
 **SWITZERLAND:**\
-"We have a long history of pharmaceutical innovation."
+We brought fondue and chocolate.
 
 **LESTER:**\
-"Wonderful! Swiss precision! Swiss watches! Swiss pharmaceutical research!"
-
-*[He holds up a watch to his ear.]*
-
-"Tick-tock. Tick-tock. That's the sound of my cervical discs negotiating a settlement!"
+Wonderful! How much?
 
 **SWITZERLAND:**\
-"Perhaps you need a medical examination."
+The chocolate is complimentary. The fondue is $48.
 
 **LESTER:**\
-"Perhaps I need an international research grant!"
+Does the cheese come with a financial advisor?
 
-*[He takes a drink of water, pauses, and makes an exaggerated squeaking sound.]*
-
-"That's the beauty of the neck! It provides a passage for swallowing! The pharynx, the larynx, the esophagus!"
-
-*[He holds up three signs.]*
-
-"One for breathing, one for speaking, one for food! Three departments! No shared management!"
-
-### SCENE 7 — FRANCE AND THE FRENCH FRYER DISASTER
-
-*[A French accordion plays. Lester rolls out a miniature fryer station.]*
-
-**FRANCE:**\
-"Bienvenue! We have a fine restaurant kitchen!"
+## **Scene 2: The neck has international relations**
 
 **LESTER:**\
-"Oui! Bonjour! French fries! Magnifique!"
+Now, before we eat, I need to explain something about the human neck.
 
-*[He opens a bottle marked UNKNOWN CLEANER.]*
-
-"Now, let's discuss chemical safety!"
-
-**FRANCE:**\
-"That is a cleaning chemical. You must read its safety data sheet."
-
-**LESTER:**\
-"Oui! Oui! SDS! MSDS! The great international book of DON'T PUT THAT IN THE FRYER!"
-
-*[A kitchen bell rings.]*
-
-"THE OIL! THE CLEANER! THE DEGREASER! THE SANITIZER!"
-
-*[He looks at the audience.]*
-
-"THAT'S NOT A RECIPE! THAT'S AN INTERNATIONAL INCIDENT!"
-
-**FRANCE:**\
-"Do not mix incompatible products!"
-
-**LESTER:**\
-"Exactly! You don't make vinaigrette with industrial degreaser!"
-
-*[He looks toward the fryer.]*
-
-"And if there's an unknown chemical spill, you don't grab a mop and start improvising! You isolate the area, follow the emergency response plan, and get qualified personnel!"
-
-*[He slips theatrically on a padded prop floor.]*
-
-"MON DIEU! THE FLOOR HAS DECLARED INDEPENDENCE!"
-
-### SCENE 8 — THE BIBLICAL INTERNATIONAL SUMMIT
-
-*[All representatives gather around the podium. Lester struggles upright, his neck brace crooked.]*
-
-**THE UNITED NATIONS:**\
-"We need a universal declaration of medical ethics."
+It has seven cervical vertebrae. Seven! That's more structural support than some international trade agreements!
 
 **AMERICA:**\
-"Informed consent."
+We have a strong neck!
+
+**LESTER:**\
+America, you have a strong appetite. Your neck is just trying to negotiate with your stomach!
 
 **CHINA:**\
-"Responsible manufacturing."
+The neck connects the head to the body.
+
+**LESTER:**\
+Exactly! The neck is an international shipping route. The brain sends orders down, the body sends complaints up, and the stomach keeps filing customs declarations!
 
 **INDIA:**\
-"Accessible medicines."
+And the tongue?
 
-**GERMANY:**\
-"Industrial safety."
-
-**SWITZERLAND:**\
-"Research quality."
+**LESTER:**\
+The tongue is the international ambassador of food. It negotiates with every curry, every dumpling, every sausage, every sauce.
 
 **FRANCE:**\
-"Chemical safety."
+And the palate?
 
 **LESTER:**\
-"And a properly functioning n-n-n-neck!"
+The palate is the food critic. It says, "This is exquisite," while the stomach says, "Please stop."
 
-*[He points to the skeleton.]*
-
-"Because without the neck, there is no head of state!"
-
-*[He pauses.]*
-
-"Without the head, there is no brain trust!"
-
-*[Another pause.]*
-
-"And without the brain trust, we're just seven vertebrae arguing over a pharmaceutical contract!"
-
-*[He starts laughing uncontrollably in a cartoonish high-pitched voice.]*
-
-"BWEH-HEH-HEH-HEH! GLOO-GLOO-GLOO! AAAAA-HA-HA-HA!"
-
-*[A stage assistant switches on a fake heartbeat monitor. Lester clutches his chest, staggers and falls onto the padded mat. The monitor displays: SIMULATED EMERGENCY — COMEDY PERFORMANCE.]*
+**GERMANY:**\
+The cervical spine must be properly aligned.
 
 **LESTER:**\
-"Tell the United Nations... I left my cervical spine... in the international waiting room!"
+Yes! My neck is so crooked, I can't look at a menu without turning my entire economic policy!
 
-*[He raises one finger.]*
+**UN MODERATOR:**\
+Please keep the conversation respectful.
 
-"And remember..."
+**LESTER:**\
+I'm trying! My head keeps turning toward the dessert table without consulting the rest of my body!
 
-"THOU SHALT NOT MIX THE FRYER CLEANER WITH THE COOKING OIL!"
+*(Lester slowly turns his head toward the chocolate.)*
 
-*[He falls backward. The skeleton collapses in the opposite direction.]*
+**LESTER:**\
+B-b-b-b-because... I s-s-s-see... CHOCOLATE!
 
-**THE UNITED NATIONS:**\
-"Meeting adjourned."
+*(He makes an exaggerated cartoon noise and pretends his neck has locked. A harmless padded chair catches him.)*
 
-**LESTER (from the floor):**\
-"B-b-b-bye everybody! Bwehehehe! May your necks be strong, your research ethical, your chemicals properly labeled, and your pharmaceutical supply chains... fully insured!"
+**SWITZERLAND:**\
+You need medical attention.
 
-*[Curtain.]*
+**LESTER:**\
+No! I need a second dessert!
 
-**Performance note:** The phonetic dialogue is written for exaggerated American cartoon-comedy delivery: bouncing vowels, hard consonants, nasal resonance, rapid stutters, tongue flutters, squeaks and abrupt changes in pitch. The medical episodes should be performed with safe theatrical choreography rather than actual seizure or cardiac-event imitation.
+## **Scene 3: Food, medicine, and the paperwork buffet**
+
+**LESTER:**\
+Now, let's talk about medical research. Every country has laboratories, universities, pharmaceutical companies, and regulations.
+
+And every country has somebody who says, "Don't worry, we tested it!"
+
+**AMERICA:**\
+We have the FDA!
+
+**LESTER:**\
+Good! Because somebody has to explain why the ingredients list on American food is longer than the Constitution!
+
+**INDIA:**\
+We manufacture generic medicines for many countries.
+
+**LESTER:**\
+And India makes some wonderful food. But I want to know why the medicine bottle says, "Take with food," and the restaurant gives me enough food to require another prescription!
+
+**CHINA:**\
+We manufacture many chemical ingredients and pharmaceutical materials.
+
+**LESTER:**\
+And we appreciate the manufacturing. But please label everything! I don't want to confuse cooking oil with laboratory chemicals!
+
+**GERMANY:**\
+Safety documentation is essential.
+
+**LESTER:**\
+Germany brought an SDS to dinner!
+
+**GERMANY:**\
+It explains hazards, handling, storage, and emergency procedures.
+
+**LESTER:**\
+Wonderful! Does it explain what happens when you eat too much sauerkraut?
+
+**GERMANY:**\
+That is outside the scope of this document.
+
+**FRANCE:**\
+We believe in culinary tradition.
+
+**LESTER:**\
+France, your sauces have more documentation than some pharmaceutical trials!
+
+**FRANCE:**\
+A good sauce requires patience.
+
+**LESTER:**\
+So does a good clinical trial. The difference is that I can taste the sauce before signing a consent form!
+
+**UN MODERATOR:**\
+Human subjects must be protected. Research requires informed consent, independent review, and ethical oversight.
+
+**LESTER:**\
+Absolutely. History has shown us why. The Guatemala experiments, the Pfizer Trovan controversy in Nigeria, and other medical research abuses remind us that human beings are not laboratory equipment.
+
+**AMERICA:**\
+We need accountability.
+
+**LESTER:**\
+Yes! And transparency. If you're going to ask somebody to participate in research, don't hide the ingredients, the risks, or the fine print!
+
+**INDIA:**\
+And don't forget the people who need the medicine.
+
+**LESTER:**\
+Exactly! Healthcare should not be a luxury appetizer served only to people who can afford the main course!
+
+## **Scene 4: The French fry emergency**
+
+*(A restaurant fryer is wheeled onto the stage. It is unplugged and contains no hot oil.)*
+
+**FRANCE:**\
+We must discuss the kitchen.
+
+**AMERICA:**\
+We have French fries!
+
+**FRANCE:**\
+Actually, the name is disputed.
+
+**LESTER:**\
+Oh, here we go. We can't even agree on the nationality of a potato!
+
+**BELGIUM:**\
+We would like a word.
+
+**LESTER:**\
+See? Now the potato has diplomatic representation!
+
+**GERMANY:**\
+The fryer must be maintained correctly.
+
+**LESTER:**\
+Of course. You need to know what is in the fryer, what is being cleaned, and what chemicals are being used.
+
+**AMERICA:**\
+We have a cleaning crew.
+
+**LESTER:**\
+Good. Do they have safety data sheets?
+
+**AMERICA:**\
+They have a mop.
+
+**LESTER:**\
+A mop is not a chemical safety program!
+
+**FRANCE:**\
+And never confuse the cleaning chemicals with the cooking ingredients.
+
+**LESTER:**\
+That's right! The only thing that should be seasoning the fries is salt, not something with a warning label!
+
+*(Lester pretends to inspect the fryer, leans forward, then jumps backward.)*
+
+**LESTER:**\
+Aaaah! I found the secret ingredient!
+
+**AMERICA:**\
+What is it?
+
+**LESTER:**\
+A health inspector!
+
+## **Scene 5: The international dessert summit**
+
+**UN MODERATOR:**\
+We have resolved several disagreements. Let us finish with dessert.
+
+**CHINA:**\
+We have sweet red bean pastries.
+
+**INDIA:**\
+We have gulab jamun and kheer.
+
+**GERMANY:**\
+We have Black Forest cake.
+
+**SWITZERLAND:**\
+We have chocolate.
+
+**FRANCE:**\
+We have crème brûlée.
+
+**AMERICA:**\
+We have apple pie.
+
+**LESTER:**\
+Now that's international cooperation!
+
+**AMERICA:**\
+We also have ice cream.
+
+**LESTER:**\
+Wonderful!
+
+**INDIA:**\
+We have mango lassi.
+
+**LESTER:**\
+Wonderful!
+
+**FRANCE:**\
+We have espresso.
+
+**LESTER:**\
+Wonderful!
+
+**GERMANY:**\
+We have coffee.
+
+**LESTER:**\
+Wonderful!
+
+**SWITZERLAND:**\
+We have a bill.
+
+**LESTER:**\
+There it is. The one international language everybody understands!
+
+*(Lester looks at the bill, then slowly turns toward the audience.)*
+
+**LESTER:**\
+My neck is stiff. My back hurts. My stomach is full. My wallet has suffered a financial collapse.
+
+**UN MODERATOR:**\
+And what have we learned tonight?
+
+**LESTER:**\
+That every country has its own food, its own traditions, its own medicine, and its own way of doing paperwork.
+
+But everybody has the same problem...
+
+*(Long dramatic pause.)*
+
+**LESTER:**\
+Nobody wants to wash the dishes!
+
+**ALL:**\
+NOT ME!
+
+*(Lester's head snaps around theatrically.)*
+
+**LESTER:**\
+B-b-b-b-but... I thought this was the United Nations!
+
+**UN MODERATOR:**\
+It is.
+
+**LESTER:**\
+Then somebody negotiate a dishwasher treaty!
+
+*(Lights fade. Lester reaches for one last biscuit.)*
+
+**LESTER:**\
+And somebody pass the gravy. This neck isn't going to lubricate itself!
+
+**END.**
