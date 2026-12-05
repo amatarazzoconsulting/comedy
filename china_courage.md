@@ -1,6 +1,4 @@
-Here is a collection of dark political and technological satire built around China's military, rejected SSL certificates, American military policy, international hypocrisy, and the historical record of governments that claim to protect people while causing suffering.
 
-The humor targets governments, military institutions, bureaucracy, propaganda, and political double standards—not ordinary Chinese, Vietnamese, Cambodian, African, Black, or British people.
 
 ## **SSL Certificates and the Chinese Military**
 
@@ -43,4 +41,3 @@ A Chinese military server received `CERTIFICATE_VERIFY_FAILED`. Its engineers sp
 
 14\. A government claimed its health policies were functioning perfectly. The population disagreed. The government classified the disagreement as a communications problem.
 
-**The underlying punchline:** Governments can spend billions establishing military superiority, intelligence networks, encrypted communications, and international influence. Yet the most basic test of government competence is whether ordinary people can live safely, receive healthcare, and trust the institutions responsible for protecting them.
