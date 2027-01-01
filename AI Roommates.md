@@ -1,7 +1,3 @@
-I have organized the material into a more cohesive comedy piece, preserving the original humor and central idea: **Claude is the brilliant academic you respect, while Qwen 4MAX is the one you want to spend the evening with.**
-
-I've also tightened the dialogue, removed the duplicated scenes, completed the unfinished ending, and incorporated your original stand-up introduction about having to activate both AI systems just before going to bed.
-
 # **Bedtime with the AI Roommates**
 
 *A one-act comedy in five scenes, plus a lullaby.*
