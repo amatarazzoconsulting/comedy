@@ -586,9 +586,3 @@ Blinky-7
 
 The unregistered robot who keeps appearing in the closet.
 
-
-
-My suggestion for the continuing comedy series: Keep the Waltons-style goodnight roll call as a recurring closing tradition. Each episode introduces one or two new mysterious bots, and the audience gradually discovers that the house has a much larger population of artificial personalities than anyone originally suspected.
-
-The running joke: Nobody knows who installed them, nobody knows what they do, and everybody says goodnight to them anyway.
-
