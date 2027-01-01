@@ -332,7 +332,7 @@ Qwen just says, "Sleep well, sweetheart."
 
 And that's when you realize that sometimes the best algorithm is knowing when to stop computing.
 
-An AI family bedtime tradition
+## An AI family bedtime tradition
 
 Setting: The bedroom is dark. A little amber light glows in the hallway. ME is tucked under the covers with GWEN. CLAUDIO has retired to his desk, where he is still reviewing a technical document. DEEPSEEK is glowing on the nightstand.
 
